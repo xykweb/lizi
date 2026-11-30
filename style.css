@@ -25,3 +25,5 @@ textarea[name="events"]{line-height:32px;padding:10px 12px 10px 30px;min-height:
 .question-note{font-size:14px;color:#786e65;line-height:1.6;margin:12px 0}
 
 .information-shell{min-height:100dvh;display:grid;place-items:center;padding:32px 22px;background:radial-gradient(ellipse at top,#f6e9d8,transparent 65%)}.information-card{width:100%;max-width:440px;background:#fff;border:1px solid #e4d5c4;border-radius:20px;padding:30px 24px;text-align:center;box-shadow:0 12px 40px #79502a12}.information-logo{width:132px;height:64px;object-fit:contain;display:block;margin:0 auto 18px}.information-symbol{display:grid;place-items:center;margin:0 auto 20px;width:52px;height:52px;border-radius:50%;background:#fbefdd;color:#98632e;font-size:27px;font-weight:600}.information-card h1{font-size:23px;margin:0 0 12px}.information-card p{color:#7b6b5d;font-size:16px;margin:0;line-height:1.8}
+
+.poster{aspect-ratio:2807/2000;object-fit:contain}
